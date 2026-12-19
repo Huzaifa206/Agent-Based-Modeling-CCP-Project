@@ -4,14 +4,16 @@
 
 An immersive agent-based simulation of geopolitical resource dependencies, international trade, trade contagion, and conflict emergence. The core lesson: a single chokepoint closure, sanction, or alliance shift cascades through shipping, prices, insurance, importers, domestic politics, and diplomacy.
 
+*A collaborative team project built as a combined effort by [@HunainxAhmed](https://github.com/HunainxAhmed), [@LegitTorch207](https://github.com/LegitTorch207), and [@Huzaifa206](https://github.com/Huzaifa206).*
+
 ---
 
 ## Quick Start
 
 ### Windows Quick Launchers (`.bat`)
-- Double-click [start-geosim.bat](start-geosim.bat) to launch the browser app (`http://localhost:5173`) automatically.
-- Double-click [run-headless.bat](run-headless.bat) (or run `run-headless.bat scenarios\red_sea.json 20 --sweep`) for headless runs and CSV sweeps.
-- Double-click [run-tests.bat](run-tests.bat) to run typecheck, build, Vitest, and Playwright smoke tests.
+- Double-click [start-geosim.bat](https://www.google.com/search?q=start-geosim.bat) to launch the browser app (`http://localhost:5173`) automatically.
+- Double-click [run-headless.bat](https://www.google.com/search?q=run-headless.bat) (or run `run-headless.bat scenarios\red_sea.json 20 --sweep`) for headless runs and CSV sweeps.
+- Double-click [run-tests.bat](https://www.google.com/search?q=run-tests.bat) to run typecheck, build, Vitest, and Playwright smoke tests.
 
 ### Browser (interactive)
 ```bash
