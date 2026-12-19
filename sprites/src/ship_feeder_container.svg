@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Feeder Container Ship -->
+  <path d="M32 7 L40 16 L40 54 L36 58 L28 58 L24 54 L24 16 Z" fill="#333940" stroke="#1b2026" stroke-width="1.5"/>
+  <rect x="26" y="15" width="12" height="4" fill="#e8e2d0" stroke="#1b2026" stroke-width="1"/>
+  <rect x="26" y="22" width="12" height="7" fill="#2f6f73" stroke="#1b2026" stroke-width="1"/>
+  <rect x="26" y="31" width="12" height="7" fill="#c9c0a4" stroke="#1b2026" stroke-width="1"/>
+  <rect x="26" y="40" width="12" height="7" fill="#d9a441" stroke="#1b2026" stroke-width="1"/>
+</svg>

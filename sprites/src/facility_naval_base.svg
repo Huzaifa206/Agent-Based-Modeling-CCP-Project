@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Naval Base: concrete pier finger + drydock + radar mast -->
+  <polygon points="8,44 56,44 52,54 8,54" fill="#4a525c" stroke="#1b2026" stroke-width="1.5"/>
+  <rect x="12" y="28" width="16" height="16" fill="#333940" stroke="#1b2026" stroke-width="1.5"/>
+  <rect x="14" y="30" width="12" height="4" fill="#2f6f73"/>
+  <path d="M36 44 L36 16" stroke="#c9c0a4" stroke-width="2.5"/>
+  <line x1="30" y1="22" x2="42" y2="22" stroke="#e8e2d0" stroke-width="2"/>
+  <circle cx="36" cy="14" r="3" fill="#d9a441" stroke="#1b2026" stroke-width="1"/>
+  <rect x="44" y="36" width="10" height="8" fill="#68727f" stroke="#1b2026" stroke-width="1"/>
+</svg>

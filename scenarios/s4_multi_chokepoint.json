@@ -1,0 +1,18 @@
+{
+  "id": "s4_multi_chokepoint",
+  "name": "S4: Multi-Chokepoint Crisis",
+  "description": "Coordinated closure of Strait of Hormuz and restriction of Bab el-Mandeb forcing Cape of Good Hope detours and pipeline bypasses.",
+  "seed": 4204,
+  "startDate": "2026-01-05",
+  "enabledCountries": ["USA","CHN","SAU","ARE","IRN","JPN","KOR","IND","DEU","GBR","RUS","UKR","TWN","QAT","SGP","EGY","TUR","BRA","AUS","NOR","CAN","MEX","FRA","ITA","NLD","NGA"],
+  "initialRelationOverrides": [
+    { "from": "IRN", "to": "USA", "score": -65, "rivalry": true },
+    { "from": "USA", "to": "IRN", "score": -65, "rivalry": true, "sanctionLevel": 0.7 }
+  ],
+  "chokepointStates": {},
+  "tradePolicyOverrides": [],
+  "shockSchedule": [
+    { "tick": 2, "type": "chokepoint_status", "targetId": "strait_of_hormuz", "value": "closed", "description": "Strait of Hormuz closed amid maritime standoff." },
+    { "tick": 3, "type": "chokepoint_status", "targetId": "bab_el_mandeb", "value": "restricted", "description": "Red Sea transit restrictions force Cape detours." }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "s1_baseline",
+  "name": "S1: Free-Trade Baseline",
+  "description": "Stable international baseline across 26 major geopolitical economies with open chokepoints and no scheduled shocks.",
+  "seed": 4201,
+  "startDate": "2026-01-05",
+  "enabledCountries": ["USA","CHN","SAU","ARE","IRN","JPN","KOR","IND","DEU","GBR","RUS","UKR","TWN","QAT","SGP","EGY","TUR","BRA","AUS","NOR","CAN","MEX","FRA","ITA","NLD","NGA"],
+  "initialRelationOverrides": [],
+  "chokepointStates": {},
+  "tradePolicyOverrides": [],
+  "shockSchedule": []
+}

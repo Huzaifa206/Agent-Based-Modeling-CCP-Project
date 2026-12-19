@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Oil Terminal: 3/4 oblique jetty, loading arms, storage tanks -->
+  <rect x="6" y="44" width="52" height="8" fill="#4a525c" stroke="#1b2026" stroke-width="1.5"/>
+  <ellipse cx="18" cy="24" rx="10" ry="5" fill="#e8e2d0" stroke="#1b2026" stroke-width="1.2"/>
+  <rect x="8" y="24" width="20" height="14" fill="#c9c0a4" stroke="#1b2026" stroke-width="1.2"/>
+  <ellipse cx="18" cy="38" rx="10" ry="5" fill="#9f967c" stroke="#1b2026" stroke-width="1.2"/>
+  <ellipse cx="42" cy="26" rx="9" ry="4" fill="#e8e2d0" stroke="#1b2026" stroke-width="1.2"/>
+  <rect x="33" y="26" width="18" height="12" fill="#c9c0a4" stroke="#1b2026" stroke-width="1.2"/>
+  <ellipse cx="42" cy="38" rx="9" ry="4" fill="#9f967c" stroke="#1b2026" stroke-width="1.2"/>
+  <path d="M20 44 L24 34 L36 34 L40 44" fill="none" stroke="#2f6f73" stroke-width="2.5"/>
+  <rect x="26" y="38" width="8" height="8" fill="#d9a441" stroke="#1b2026" stroke-width="1"/>
+</svg>

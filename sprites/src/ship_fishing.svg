@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Fishing Vessel: small hull with boom outline -->
+  <path d="M32 10 L40 22 L39 52 L25 52 L24 22 Z" fill="#4a525c" stroke="#1b2026" stroke-width="1.5"/>
+  <rect x="27" y="22" width="10" height="8" fill="#e8e2d0" stroke="#1b2026" stroke-width="1"/>
+  <line x1="32" y1="30" x2="20" y2="44" stroke="#d9a441" stroke-width="1.8"/>
+  <line x1="32" y1="30" x2="44" y2="44" stroke="#d9a441" stroke-width="1.8"/>
+</svg>

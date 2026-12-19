@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- VLCC: wider, larger silhouette -->
+  <path d="M32 3 L45 13 L45 57 L40 61 L24 61 L19 57 L19 13 Z" fill="#4a525c" stroke="#1b2026" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M32 3 L45 13 L45 57 L40 61 L32 61 Z" fill="#333940"/>
+  <path d="M32 3 L45 13 L45 57 L40 61 L24 61 L19 57 L19 13 Z" fill="none" stroke="#1b2026" stroke-width="1.5"/>
+  <!-- Faction band -->
+  <rect x="20" y="12" width="24" height="3" fill="#2f6f73"/>
+  <!-- Twin tank rows -->
+  <rect x="22" y="17" width="9" height="8" fill="#8a2b2b" stroke="#1b2026" stroke-width="1"/>
+  <rect x="33" y="17" width="9" height="8" fill="#8a2b2b" stroke="#1b2026" stroke-width="1"/>
+  <rect x="22" y="27" width="9" height="8" fill="#8a2b2b" stroke="#1b2026" stroke-width="1"/>
+  <rect x="33" y="27" width="9" height="8" fill="#8a2b2b" stroke="#1b2026" stroke-width="1"/>
+  <rect x="22" y="37" width="9" height="8" fill="#6e2020" stroke="#1b2026" stroke-width="1"/>
+  <rect x="33" y="37" width="9" height="8" fill="#6e2020" stroke="#1b2026" stroke-width="1"/>
+  <!-- Stern bridge -->
+  <rect x="23" y="49" width="18" height="8" fill="#e8e2d0" stroke="#1b2026" stroke-width="1"/>
+  <rect x="27" y="52" width="10" height="3" fill="#1b2026"/>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- LNG Carrier: rounded Moss sphere tanks -->
+  <path d="M32 4 L42 15 L42 55 L38 60 L26 60 L22 55 L22 15 Z" fill="#4a525c" stroke="#1b2026" stroke-width="1.5"/>
+  <path d="M32 4 L42 15 L42 55 L38 60 L32 60 Z" fill="#333940"/>
+  <rect x="23" y="14" width="18" height="3" fill="#d9a441"/>
+  <!-- 4 Moss sphere domes with two-tone shadow -->
+  <circle cx="32" cy="21" r="5.5" fill="#e8e2d0" stroke="#1b2026" stroke-width="1"/>
+  <path d="M32 15.5 A5.5 5.5 0 0 1 32 26.5 Z" fill="#b8b19e"/>
+  <circle cx="32" cy="31" r="5.5" fill="#e8e2d0" stroke="#1b2026" stroke-width="1"/>
+  <path d="M32 25.5 A5.5 5.5 0 0 1 32 36.5 Z" fill="#b8b19e"/>
+  <circle cx="32" cy="41" r="5.5" fill="#e8e2d0" stroke="#1b2026" stroke-width="1"/>
+  <path d="M32 35.5 A5.5 5.5 0 0 1 32 46.5 Z" fill="#b8b19e"/>
+  <!-- Stern bridge -->
+  <rect x="25" y="50" width="14" height="6" fill="#e8e2d0" stroke="#1b2026" stroke-width="1"/>
+</svg>

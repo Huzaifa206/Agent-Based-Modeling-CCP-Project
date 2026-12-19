@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Aircraft Carrier: flat angled flight deck -->
+  <path d="M26 5 L42 5 L44 58 L20 58 L19 22 Z" fill="#4a525c" stroke="#1b2026" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M32 5 L42 5 L44 58 L32 58 Z" fill="#333940"/>
+  <!-- Angled deck centerlines -->
+  <line x1="26" y1="10" x2="34" y2="54" stroke="#e8e2d0" stroke-width="1.4" stroke-dasharray="4 3"/>
+  <line x1="37" y1="8" x2="37" y2="54" stroke="#d9a441" stroke-width="1"/>
+  <!-- Island superstructure -->
+  <rect x="39" y="26" width="4" height="12" fill="#e8e2d0" stroke="#1b2026" stroke-width="1"/>
+  <!-- Faction stripe -->
+  <rect x="25" y="7" width="16" height="2.5" fill="#2f6f73"/>
+</svg>

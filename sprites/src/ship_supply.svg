@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Supply / Replenishment Ship: mid-size with gantry -->
+  <path d="M32 6 L41 16 L41 55 L37 59 L27 59 L23 55 L23 16 Z" fill="#68727f" stroke="#1b2026" stroke-width="1.5"/>
+  <rect x="24" y="16" width="16" height="3" fill="#5b8c6a"/>
+  <!-- Replenishment gantries -->
+  <rect x="21" y="24" width="22" height="3" fill="#e8e2d0" stroke="#1b2026" stroke-width="1"/>
+  <rect x="21" y="36" width="22" height="3" fill="#e8e2d0" stroke="#1b2026" stroke-width="1"/>
+  <rect x="26" y="48" width="12" height="7" fill="#c9c0a4" stroke="#1b2026" stroke-width="1"/>
+</svg>

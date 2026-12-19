@@ -1,0 +1,30 @@
+{
+  "id": "red_sea_disruption",
+  "name": "Red Sea Disruption",
+  "description": "Persistent Houthi-style missile attacks render Bab el-Mandeb and Suez Canal transit uninsurable. Tankers divert via Cape of Good Hope, absorbing vessel capacity and driving freight spikes.",
+  "seed": 2142026,
+  "startDate": "2026-02-02",
+  "enabledCountries": ["USA", "CHN", "SAU", "ARE", "QAT", "IRN", "JPN", "KOR", "IND", "DEU", "RUS", "UKR"],
+  "initialRelationOverrides": [],
+  "chokepointStates": {
+    "bab_el_mandeb": { "status": "harassed", "capacityFraction": 0.6, "riskIndex": 0.55 },
+    "suez_canal": { "status": "harassed", "capacityFraction": 0.65, "riskIndex": 0.45 }
+  },
+  "tradePolicyOverrides": [],
+  "shockSchedule": [
+    {
+      "tick": 2,
+      "type": "chokepoint_status",
+      "targetId": "bab_el_mandeb",
+      "value": "restricted",
+      "description": "Sustained missile threat renders Red Sea corridor effectively closed for commercial tankers"
+    },
+    {
+      "tick": 2,
+      "type": "chokepoint_status",
+      "targetId": "suez_canal",
+      "value": "restricted",
+      "description": "Egypt closes Suez Canal to unescorted commercial traffic due to missile overflight risk"
+    }
+  ]
+}

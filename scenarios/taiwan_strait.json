@@ -1,0 +1,34 @@
+{
+  "id": "taiwan_strait_blockade",
+  "name": "Taiwan Strait Blockade",
+  "description": "China establishes a naval exclusion zone across the Taiwan Strait in week 3. Semiconductor supply chains, East Asian trade flows, and US/Japan alliance responses are tested.",
+  "seed": 8302026,
+  "startDate": "2026-03-02",
+  "enabledCountries": ["USA", "CHN", "JPN", "KOR", "IND", "DEU", "SAU", "ARE", "QAT", "RUS", "IRN", "UKR"],
+  "initialRelationOverrides": [
+    { "from": "CHN", "to": "USA", "score": -38, "rivalry": true, "sanctionLevel": 0.1 },
+    { "from": "USA", "to": "CHN", "score": -35, "rivalry": true, "sanctionLevel": 0.12 },
+    { "from": "USA", "to": "JPN", "score": 85, "allianceStrength": 0.9 },
+    { "from": "JPN", "to": "USA", "score": 85, "allianceStrength": 0.9 }
+  ],
+  "chokepointStates": {
+    "taiwan_strait": { "status": "open", "capacityFraction": 1.0, "riskIndex": 0.12 }
+  },
+  "tradePolicyOverrides": [],
+  "shockSchedule": [
+    {
+      "tick": 3,
+      "type": "chokepoint_status",
+      "targetId": "taiwan_strait",
+      "value": "restricted",
+      "description": "Chinese naval exclusion zone established — commercial traffic restricted"
+    },
+    {
+      "tick": 6,
+      "type": "sanction",
+      "targetId": "USA->CHN",
+      "value": 0.45,
+      "description": "US export controls on advanced semiconductors and EDA tools"
+    }
+  ]
+}

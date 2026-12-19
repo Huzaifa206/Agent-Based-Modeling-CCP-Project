@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Naval Destroyer: slim hull, forward turret, helipad mark, radar mast -->
+  <path d="M32 3 L38 18 L38 54 L35 60 L29 60 L26 54 L26 18 Z" fill="#68727f" stroke="#1b2026" stroke-width="1.5"/>
+  <path d="M32 3 L38 18 L38 54 L35 60 L32 60 Z" fill="#4a525c"/>
+  <rect x="27" y="19" width="10" height="2.5" fill="#8a2b2b"/>
+  <!-- Forward turret -->
+  <circle cx="32" cy="15" r="2.5" fill="#e8e2d0" stroke="#1b2026" stroke-width="1"/>
+  <line x1="32" y1="15" x2="32" y2="9" stroke="#1b2026" stroke-width="1.5"/>
+  <!-- Superstructure & radar mast -->
+  <rect x="28" y="25" width="8" height="14" fill="#c9c0a4" stroke="#1b2026" stroke-width="1"/>
+  <line x1="27" y1="31" x2="37" y2="31" stroke="#1b2026" stroke-width="1.5"/>
+  <!-- Helipad mark -->
+  <rect x="28" y="45" width="8" height="10" fill="#333940" stroke="#1b2026" stroke-width="1"/>
+  <circle cx="32" cy="50" r="2.5" fill="none" stroke="#e8e2d0" stroke-width="1"/>
+</svg>

@@ -1,0 +1,21 @@
+{
+  "ink": "#14181d",
+  "slate": "#1b2026",
+  "slateLight": "#283039",
+  "bone": "#e8e2d0",
+  "boneShadow": "#b8b19e",
+  "parchment": "#c9c0a4",
+  "parchmentShadow": "#9f967c",
+  "seaTeal": "#2f6f73",
+  "seaTealLight": "#448c90",
+  "seaTealDark": "#204d50",
+  "signalAmber": "#d9a441",
+  "signalAmberDark": "#a87c29",
+  "oxblood": "#8a2b2b",
+  "oxbloodLight": "#b23b3b",
+  "verdigris": "#5b8c6a",
+  "verdigrisDark": "#3f664b",
+  "graphite": "#4a525c",
+  "graphiteLight": "#68727f",
+  "graphiteDark": "#333940"
+}

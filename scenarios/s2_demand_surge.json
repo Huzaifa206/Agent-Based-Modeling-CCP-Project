@@ -1,0 +1,16 @@
+{
+  "id": "s2_demand_surge",
+  "name": "S2: Global Demand Surge",
+  "description": "Broad surge in global crude, LNG, and semiconductor demand testing capacity limits, inflation pass-through, and trade competition.",
+  "seed": 4202,
+  "startDate": "2026-01-05",
+  "enabledCountries": ["USA","CHN","SAU","ARE","IRN","JPN","KOR","IND","DEU","GBR","RUS","UKR","TWN","QAT","SGP","EGY","TUR","BRA","AUS","NOR","CAN","MEX","FRA","ITA","NLD","NGA"],
+  "initialRelationOverrides": [],
+  "chokepointStates": {},
+  "tradePolicyOverrides": [],
+  "shockSchedule": [
+    { "tick": 2, "type": "demand_surge", "targetId": "crude", "value": 1.18, "description": "Industrial rebound raises global crude demand by 18%." },
+    { "tick": 3, "type": "demand_surge", "targetId": "lng", "value": 1.2, "description": "Cold snap and power generation push LNG demand up 20%." },
+    { "tick": 4, "type": "demand_surge", "targetId": "semiconductors", "value": 1.25, "description": "AI & industrial expansion surges chip demand by 25%." }
+  ]
+}

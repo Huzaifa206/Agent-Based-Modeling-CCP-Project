@@ -1,0 +1,31 @@
+{
+  "id": "black_sea_grain",
+  "name": "Black Sea Grain",
+  "description": "Russian blockade of Ukrainian Black Sea grain export routes collapses wheat supply to North Africa and Middle East importers, triggering food security crises and diplomatic scrambling.",
+  "seed": 3072026,
+  "startDate": "2026-04-06",
+  "enabledCountries": ["USA", "CHN", "SAU", "ARE", "QAT", "IRN", "JPN", "KOR", "IND", "DEU", "RUS", "UKR"],
+  "initialRelationOverrides": [
+    { "from": "RUS", "to": "UKR", "score": -95, "rivalry": true, "sanctionLevel": 0.95 },
+    { "from": "UKR", "to": "RUS", "score": -98, "rivalry": true, "sanctionLevel": 0.95 }
+  ],
+  "chokepointStates": {
+    "turkish_straits": { "status": "open", "capacityFraction": 1.0, "riskIndex": 0.08 }
+  },
+  "tradePolicyOverrides": [
+    { "from": "UKR", "to": "SAU", "commodity": "grain", "sanctionLevel": 0.95 },
+    { "from": "UKR", "to": "IND", "commodity": "grain", "sanctionLevel": 0.95 },
+    { "from": "UKR", "to": "JPN", "commodity": "grain", "sanctionLevel": 0.95 },
+    { "from": "UKR", "to": "KOR", "commodity": "grain", "sanctionLevel": 0.95 },
+    { "from": "UKR", "to": "DEU", "commodity": "grain", "sanctionLevel": 0.5 }
+  ],
+  "shockSchedule": [
+    {
+      "tick": 1,
+      "type": "supply_disruption",
+      "targetId": "UKR",
+      "value": 0.18,
+      "description": "Ukrainian grain export infrastructure destroyed — production and logistics collapse to 18% capacity"
+    }
+  ]
+}

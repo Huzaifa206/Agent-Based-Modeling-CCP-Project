@@ -1,0 +1,17 @@
+{
+  "id": "s3_climate_crisis",
+  "name": "S3: Agri & Climate Crisis",
+  "description": "Multi-region drought and flooding disrupting wheat, fertilizer, and Panama Canal logistics, exposing the Food-Energy-Tech nexus.",
+  "seed": 4203,
+  "startDate": "2026-01-05",
+  "enabledCountries": ["USA","CHN","SAU","ARE","IRN","JPN","KOR","IND","DEU","GBR","RUS","UKR","TWN","QAT","SGP","EGY","TUR","BRA","AUS","NOR","CAN","MEX","FRA","ITA","NLD","NGA"],
+  "initialRelationOverrides": [],
+  "chokepointStates": {},
+  "tradePolicyOverrides": [],
+  "shockSchedule": [
+    { "tick": 2, "type": "environmental", "targetId": "UKR", "value": "drought", "description": "Severe Black Sea drought cuts Ukrainian wheat harvest." },
+    { "tick": 3, "type": "environmental", "targetId": "BRA", "value": "flooding", "description": "Extreme flooding disrupts Brazilian agricultural output." },
+    { "tick": 4, "type": "environmental", "targetId": "panama_canal", "value": "drought", "description": "Low water levels restrict Panama Canal transits." },
+    { "tick": 5, "type": "environmental", "targetId": "IND", "value": "water_shortage", "description": "Monsoon deficit strains Indian grain output." }
+  ]
+}

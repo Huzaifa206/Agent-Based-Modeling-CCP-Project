@@ -1,0 +1,1057 @@
+{
+  "version": "0.1.0",
+  "atlasWidth": 530,
+  "atlasHeight": 926,
+  "sprites": [
+    {
+      "id": "air_airliner@64",
+      "x": 2,
+      "y": 2,
+      "w": 64,
+      "h": 64,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 64
+    },
+    {
+      "id": "air_airliner@32",
+      "x": 84,
+      "y": 18,
+      "w": 32,
+      "h": 32,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 32
+    },
+    {
+      "id": "air_airliner@16",
+      "x": 158,
+      "y": 26,
+      "w": 16,
+      "h": 16,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 16
+    },
+    {
+      "id": "air_bomber@64",
+      "x": 200,
+      "y": 2,
+      "w": 64,
+      "h": 64,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 64
+    },
+    {
+      "id": "air_bomber@32",
+      "x": 282,
+      "y": 18,
+      "w": 32,
+      "h": 32,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 32
+    },
+    {
+      "id": "air_bomber@16",
+      "x": 356,
+      "y": 26,
+      "w": 16,
+      "h": 16,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 16
+    },
+    {
+      "id": "air_cargo@64",
+      "x": 398,
+      "y": 2,
+      "w": 64,
+      "h": 64,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 64
+    },
+    {
+      "id": "air_cargo@32",
+      "x": 480,
+      "y": 18,
+      "w": 32,
+      "h": 32,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 32
+    },
+    {
+      "id": "air_cargo@16",
+      "x": 26,
+      "y": 92,
+      "w": 16,
+      "h": 16,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 16
+    },
+    {
+      "id": "air_drone@64",
+      "x": 68,
+      "y": 68,
+      "w": 64,
+      "h": 64,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 64
+    },
+    {
+      "id": "air_drone@32",
+      "x": 150,
+      "y": 84,
+      "w": 32,
+      "h": 32,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 32
+    },
+    {
+      "id": "air_drone@16",
+      "x": 224,
+      "y": 92,
+      "w": 16,
+      "h": 16,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 16
+    },
+    {
+      "id": "air_fighter@64",
+      "x": 266,
+      "y": 68,
+      "w": 64,
+      "h": 64,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 64
+    },
+    {
+      "id": "air_fighter@32",
+      "x": 348,
+      "y": 84,
+      "w": 32,
+      "h": 32,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 32
+    },
+    {
+      "id": "air_fighter@16",
+      "x": 422,
+      "y": 92,
+      "w": 16,
+      "h": 16,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 16
+    },
+    {
+      "id": "air_mil_transport@64",
+      "x": 464,
+      "y": 68,
+      "w": 64,
+      "h": 64,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 64
+    },
+    {
+      "id": "air_mil_transport@32",
+      "x": 18,
+      "y": 150,
+      "w": 32,
+      "h": 32,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 32
+    },
+    {
+      "id": "air_mil_transport@16",
+      "x": 92,
+      "y": 158,
+      "w": 16,
+      "h": 16,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 16
+    },
+    {
+      "id": "air_widebody@64",
+      "x": 134,
+      "y": 134,
+      "w": 64,
+      "h": 64,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 64
+    },
+    {
+      "id": "air_widebody@32",
+      "x": 216,
+      "y": 150,
+      "w": 32,
+      "h": 32,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 32
+    },
+    {
+      "id": "air_widebody@16",
+      "x": 290,
+      "y": 158,
+      "w": 16,
+      "h": 16,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 16
+    },
+    {
+      "id": "facility_air_base@64",
+      "x": 332,
+      "y": 134,
+      "w": 64,
+      "h": 64,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 64
+    },
+    {
+      "id": "facility_air_base@32",
+      "x": 414,
+      "y": 150,
+      "w": 32,
+      "h": 32,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 32
+    },
+    {
+      "id": "facility_air_base@16",
+      "x": 488,
+      "y": 158,
+      "w": 16,
+      "h": 16,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 16
+    },
+    {
+      "id": "facility_container_crane@64",
+      "x": 2,
+      "y": 200,
+      "w": 64,
+      "h": 64,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 64
+    },
+    {
+      "id": "facility_container_crane@32",
+      "x": 84,
+      "y": 216,
+      "w": 32,
+      "h": 32,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 32
+    },
+    {
+      "id": "facility_container_crane@16",
+      "x": 158,
+      "y": 224,
+      "w": 16,
+      "h": 16,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 16
+    },
+    {
+      "id": "facility_grain_elevator@64",
+      "x": 200,
+      "y": 200,
+      "w": 64,
+      "h": 64,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 64
+    },
+    {
+      "id": "facility_grain_elevator@32",
+      "x": 282,
+      "y": 216,
+      "w": 32,
+      "h": 32,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 32
+    },
+    {
+      "id": "facility_grain_elevator@16",
+      "x": 356,
+      "y": 224,
+      "w": 16,
+      "h": 16,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 16
+    },
+    {
+      "id": "facility_lng_terminal@64",
+      "x": 398,
+      "y": 200,
+      "w": 64,
+      "h": 64,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 64
+    },
+    {
+      "id": "facility_lng_terminal@32",
+      "x": 480,
+      "y": 216,
+      "w": 32,
+      "h": 32,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 32
+    },
+    {
+      "id": "facility_lng_terminal@16",
+      "x": 26,
+      "y": 290,
+      "w": 16,
+      "h": 16,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 16
+    },
+    {
+      "id": "facility_naval_base@64",
+      "x": 68,
+      "y": 266,
+      "w": 64,
+      "h": 64,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 64
+    },
+    {
+      "id": "facility_naval_base@32",
+      "x": 150,
+      "y": 282,
+      "w": 32,
+      "h": 32,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 32
+    },
+    {
+      "id": "facility_naval_base@16",
+      "x": 224,
+      "y": 290,
+      "w": 16,
+      "h": 16,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 16
+    },
+    {
+      "id": "facility_oil_terminal@64",
+      "x": 266,
+      "y": 266,
+      "w": 64,
+      "h": 64,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 64
+    },
+    {
+      "id": "facility_oil_terminal@32",
+      "x": 348,
+      "y": 282,
+      "w": 32,
+      "h": 32,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 32
+    },
+    {
+      "id": "facility_oil_terminal@16",
+      "x": 422,
+      "y": 290,
+      "w": 16,
+      "h": 16,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 16
+    },
+    {
+      "id": "facility_refinery@64",
+      "x": 464,
+      "y": 266,
+      "w": 64,
+      "h": 64,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 64
+    },
+    {
+      "id": "facility_refinery@32",
+      "x": 18,
+      "y": 348,
+      "w": 32,
+      "h": 32,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 32
+    },
+    {
+      "id": "facility_refinery@16",
+      "x": 92,
+      "y": 356,
+      "w": 16,
+      "h": 16,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 16
+    },
+    {
+      "id": "icon_alliance@64",
+      "x": 134,
+      "y": 332,
+      "w": 64,
+      "h": 64,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 64
+    },
+    {
+      "id": "icon_alliance@32",
+      "x": 216,
+      "y": 348,
+      "w": 32,
+      "h": 32,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 32
+    },
+    {
+      "id": "icon_alliance@16",
+      "x": 290,
+      "y": 356,
+      "w": 16,
+      "h": 16,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 16
+    },
+    {
+      "id": "icon_closure@64",
+      "x": 332,
+      "y": 332,
+      "w": 64,
+      "h": 64,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 64
+    },
+    {
+      "id": "icon_closure@32",
+      "x": 414,
+      "y": 348,
+      "w": 32,
+      "h": 32,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 32
+    },
+    {
+      "id": "icon_closure@16",
+      "x": 488,
+      "y": 356,
+      "w": 16,
+      "h": 16,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 16
+    },
+    {
+      "id": "icon_container@64",
+      "x": 2,
+      "y": 398,
+      "w": 64,
+      "h": 64,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 64
+    },
+    {
+      "id": "icon_container@32",
+      "x": 84,
+      "y": 414,
+      "w": 32,
+      "h": 32,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 32
+    },
+    {
+      "id": "icon_container@16",
+      "x": 158,
+      "y": 422,
+      "w": 16,
+      "h": 16,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 16
+    },
+    {
+      "id": "icon_crude@64",
+      "x": 200,
+      "y": 398,
+      "w": 64,
+      "h": 64,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 64
+    },
+    {
+      "id": "icon_crude@32",
+      "x": 282,
+      "y": 414,
+      "w": 32,
+      "h": 32,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 32
+    },
+    {
+      "id": "icon_crude@16",
+      "x": 356,
+      "y": 422,
+      "w": 16,
+      "h": 16,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 16
+    },
+    {
+      "id": "icon_grain@64",
+      "x": 398,
+      "y": 398,
+      "w": 64,
+      "h": 64,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 64
+    },
+    {
+      "id": "icon_grain@32",
+      "x": 480,
+      "y": 414,
+      "w": 32,
+      "h": 32,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 32
+    },
+    {
+      "id": "icon_grain@16",
+      "x": 26,
+      "y": 488,
+      "w": 16,
+      "h": 16,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 16
+    },
+    {
+      "id": "icon_lng@64",
+      "x": 68,
+      "y": 464,
+      "w": 64,
+      "h": 64,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 64
+    },
+    {
+      "id": "icon_lng@32",
+      "x": 150,
+      "y": 480,
+      "w": 32,
+      "h": 32,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 32
+    },
+    {
+      "id": "icon_lng@16",
+      "x": 224,
+      "y": 488,
+      "w": 16,
+      "h": 16,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 16
+    },
+    {
+      "id": "icon_notam@64",
+      "x": 266,
+      "y": 464,
+      "w": 64,
+      "h": 64,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 64
+    },
+    {
+      "id": "icon_notam@32",
+      "x": 348,
+      "y": 480,
+      "w": 32,
+      "h": 32,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 32
+    },
+    {
+      "id": "icon_notam@16",
+      "x": 422,
+      "y": 488,
+      "w": 16,
+      "h": 16,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 16
+    },
+    {
+      "id": "icon_rivalry@64",
+      "x": 464,
+      "y": 464,
+      "w": 64,
+      "h": 64,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 64
+    },
+    {
+      "id": "icon_rivalry@32",
+      "x": 18,
+      "y": 546,
+      "w": 32,
+      "h": 32,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 32
+    },
+    {
+      "id": "icon_rivalry@16",
+      "x": 92,
+      "y": 554,
+      "w": 16,
+      "h": 16,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 16
+    },
+    {
+      "id": "icon_sanction@64",
+      "x": 134,
+      "y": 530,
+      "w": 64,
+      "h": 64,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 64
+    },
+    {
+      "id": "icon_sanction@32",
+      "x": 216,
+      "y": 546,
+      "w": 32,
+      "h": 32,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 32
+    },
+    {
+      "id": "icon_sanction@16",
+      "x": 290,
+      "y": 554,
+      "w": 16,
+      "h": 16,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 16
+    },
+    {
+      "id": "ship_bulk_carrier@64",
+      "x": 332,
+      "y": 530,
+      "w": 64,
+      "h": 64,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 64
+    },
+    {
+      "id": "ship_bulk_carrier@32",
+      "x": 414,
+      "y": 546,
+      "w": 32,
+      "h": 32,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 32
+    },
+    {
+      "id": "ship_bulk_carrier@16",
+      "x": 488,
+      "y": 554,
+      "w": 16,
+      "h": 16,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 16
+    },
+    {
+      "id": "ship_carrier@64",
+      "x": 2,
+      "y": 596,
+      "w": 64,
+      "h": 64,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 64
+    },
+    {
+      "id": "ship_carrier@32",
+      "x": 84,
+      "y": 612,
+      "w": 32,
+      "h": 32,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 32
+    },
+    {
+      "id": "ship_carrier@16",
+      "x": 158,
+      "y": 620,
+      "w": 16,
+      "h": 16,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 16
+    },
+    {
+      "id": "ship_container_ship@64",
+      "x": 200,
+      "y": 596,
+      "w": 64,
+      "h": 64,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 64
+    },
+    {
+      "id": "ship_container_ship@32",
+      "x": 282,
+      "y": 612,
+      "w": 32,
+      "h": 32,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 32
+    },
+    {
+      "id": "ship_container_ship@16",
+      "x": 356,
+      "y": 620,
+      "w": 16,
+      "h": 16,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 16
+    },
+    {
+      "id": "ship_crude_tanker@64",
+      "x": 398,
+      "y": 596,
+      "w": 64,
+      "h": 64,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 64
+    },
+    {
+      "id": "ship_crude_tanker@32",
+      "x": 480,
+      "y": 612,
+      "w": 32,
+      "h": 32,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 32
+    },
+    {
+      "id": "ship_crude_tanker@16",
+      "x": 26,
+      "y": 686,
+      "w": 16,
+      "h": 16,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 16
+    },
+    {
+      "id": "ship_destroyer@64",
+      "x": 68,
+      "y": 662,
+      "w": 64,
+      "h": 64,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 64
+    },
+    {
+      "id": "ship_destroyer@32",
+      "x": 150,
+      "y": 678,
+      "w": 32,
+      "h": 32,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 32
+    },
+    {
+      "id": "ship_destroyer@16",
+      "x": 224,
+      "y": 686,
+      "w": 16,
+      "h": 16,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 16
+    },
+    {
+      "id": "ship_feeder_container@64",
+      "x": 266,
+      "y": 662,
+      "w": 64,
+      "h": 64,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 64
+    },
+    {
+      "id": "ship_feeder_container@32",
+      "x": 348,
+      "y": 678,
+      "w": 32,
+      "h": 32,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 32
+    },
+    {
+      "id": "ship_feeder_container@16",
+      "x": 422,
+      "y": 686,
+      "w": 16,
+      "h": 16,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 16
+    },
+    {
+      "id": "ship_fishing@64",
+      "x": 464,
+      "y": 662,
+      "w": 64,
+      "h": 64,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 64
+    },
+    {
+      "id": "ship_fishing@32",
+      "x": 18,
+      "y": 744,
+      "w": 32,
+      "h": 32,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 32
+    },
+    {
+      "id": "ship_fishing@16",
+      "x": 92,
+      "y": 752,
+      "w": 16,
+      "h": 16,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 16
+    },
+    {
+      "id": "ship_lng_carrier@64",
+      "x": 134,
+      "y": 728,
+      "w": 64,
+      "h": 64,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 64
+    },
+    {
+      "id": "ship_lng_carrier@32",
+      "x": 216,
+      "y": 744,
+      "w": 32,
+      "h": 32,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 32
+    },
+    {
+      "id": "ship_lng_carrier@16",
+      "x": 290,
+      "y": 752,
+      "w": 16,
+      "h": 16,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 16
+    },
+    {
+      "id": "ship_patrol_boat@64",
+      "x": 332,
+      "y": 728,
+      "w": 64,
+      "h": 64,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 64
+    },
+    {
+      "id": "ship_patrol_boat@32",
+      "x": 414,
+      "y": 744,
+      "w": 32,
+      "h": 32,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 32
+    },
+    {
+      "id": "ship_patrol_boat@16",
+      "x": 488,
+      "y": 752,
+      "w": 16,
+      "h": 16,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 16
+    },
+    {
+      "id": "ship_roro@64",
+      "x": 2,
+      "y": 794,
+      "w": 64,
+      "h": 64,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 64
+    },
+    {
+      "id": "ship_roro@32",
+      "x": 84,
+      "y": 810,
+      "w": 32,
+      "h": 32,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 32
+    },
+    {
+      "id": "ship_roro@16",
+      "x": 158,
+      "y": 818,
+      "w": 16,
+      "h": 16,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 16
+    },
+    {
+      "id": "ship_supply@64",
+      "x": 200,
+      "y": 794,
+      "w": 64,
+      "h": 64,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 64
+    },
+    {
+      "id": "ship_supply@32",
+      "x": 282,
+      "y": 810,
+      "w": 32,
+      "h": 32,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 32
+    },
+    {
+      "id": "ship_supply@16",
+      "x": 356,
+      "y": 818,
+      "w": 16,
+      "h": 16,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 16
+    },
+    {
+      "id": "ship_vlcc@64",
+      "x": 398,
+      "y": 794,
+      "w": 64,
+      "h": 64,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 64
+    },
+    {
+      "id": "ship_vlcc@32",
+      "x": 480,
+      "y": 810,
+      "w": 32,
+      "h": 32,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 32
+    },
+    {
+      "id": "ship_vlcc@16",
+      "x": 26,
+      "y": 884,
+      "w": 16,
+      "h": 16,
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "size": 16
+    }
+  ]
+}

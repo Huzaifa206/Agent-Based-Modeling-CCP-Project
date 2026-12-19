@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- LNG Terminal: cryogenic domes + flare stack -->
+  <rect x="8" y="46" width="48" height="8" fill="#333940" stroke="#1b2026" stroke-width="1.5"/>
+  <circle cx="20" cy="34" r="10" fill="#e8e2d0" stroke="#1b2026" stroke-width="1.5"/>
+  <path d="M20 24 A10 10 0 0 1 30 34 L20 34 Z" fill="#b8b19e"/>
+  <circle cx="40" cy="36" r="8" fill="#e8e2d0" stroke="#1b2026" stroke-width="1.5"/>
+  <rect x="10" y="38" width="40" height="8" fill="#4a525c" stroke="#1b2026" stroke-width="1.2"/>
+  <line x1="52" y1="46" x2="52" y2="14" stroke="#68727f" stroke-width="2.5"/>
+  <polygon points="52,7 48,14 56,14" fill="#d9a441" stroke="#1b2026" stroke-width="1"/>
+</svg>

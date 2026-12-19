@@ -1,0 +1,17 @@
+{
+  "id": "s5_adaptive_resilience",
+  "name": "S5: Adaptive Resilience",
+  "description": "Geopolitical maritime shock followed by phased reopening, reserve releases, and autonomous diplomatic stabilization.",
+  "seed": 4205,
+  "startDate": "2026-01-05",
+  "enabledCountries": ["USA","CHN","SAU","ARE","IRN","JPN","KOR","IND","DEU","GBR","RUS","UKR","TWN","QAT","SGP","EGY","TUR","BRA","AUS","NOR","CAN","MEX","FRA","ITA","NLD","NGA"],
+  "initialRelationOverrides": [],
+  "chokepointStates": {},
+  "tradePolicyOverrides": [],
+  "shockSchedule": [
+    { "tick": 2, "type": "chokepoint_status", "targetId": "strait_of_hormuz", "value": "restricted", "description": "Initial escalation restricts Hormuz transit." },
+    { "tick": 4, "type": "sanction", "targetId": "USA->IRN", "value": 0.8, "description": "Targeted diplomatic sanctions imposed." },
+    { "tick": 12, "type": "chokepoint_status", "targetId": "strait_of_hormuz", "value": "harassed", "description": "Mediation agreement eases transit to harassed escort status." },
+    { "tick": 18, "type": "chokepoint_status", "targetId": "strait_of_hormuz", "value": "open", "description": "Full corridor reopened following ceasefire framework." }
+  ]
+}

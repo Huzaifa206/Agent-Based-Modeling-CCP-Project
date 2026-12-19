@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!-- Chokepoint Closure: octagon with slash -->
+  <polygon points="11,4 21,4 28,11 28,21 21,28 11,28 4,21 4,11" fill="#8a2b2b" stroke="#1b2026" stroke-width="1.5"/>
+  <line x1="9" y1="9" x2="23" y2="23" stroke="#e8e2d0" stroke-width="2.5"/>
+</svg>

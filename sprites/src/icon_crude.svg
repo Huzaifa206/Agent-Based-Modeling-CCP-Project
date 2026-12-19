@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!-- Crude Barrel Icon -->
+  <rect x="8" y="5" width="16" height="22" rx="1" fill="#4a525c" stroke="#1b2026" stroke-width="1.5"/>
+  <rect x="8" y="5" width="8" height="22" fill="#68727f"/>
+  <rect x="7" y="10" width="18" height="2.5" fill="#e8e2d0" stroke="#1b2026" stroke-width="1"/>
+  <rect x="7" y="19.5" width="18" height="2.5" fill="#e8e2d0" stroke="#1b2026" stroke-width="1"/>
+</svg>

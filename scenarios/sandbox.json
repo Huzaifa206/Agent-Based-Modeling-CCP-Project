@@ -1,0 +1,12 @@
+{
+  "id": "sandbox",
+  "name": "Sandbox",
+  "description": "Open sandbox with neutral starting conditions and all chokepoints open. No scheduled shocks. Use for free-form exploration.",
+  "seed": 1,
+  "startDate": "2026-01-05",
+  "enabledCountries": ["USA", "CHN", "SAU", "ARE", "QAT", "IRN", "JPN", "KOR", "IND", "DEU", "RUS", "UKR"],
+  "initialRelationOverrides": [],
+  "chokepointStates": {},
+  "tradePolicyOverrides": [],
+  "shockSchedule": []
+}

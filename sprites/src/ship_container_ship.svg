@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Container Ship: stacked container blocks in 3 muted colors, forward bridge -->
+  <path d="M32 4 L42 13 L42 57 L38 60 L26 60 L22 57 L22 13 Z" fill="#333940" stroke="#1b2026" stroke-width="1.5"/>
+  <!-- Forward bridge -->
+  <rect x="25" y="12" width="14" height="5" fill="#e8e2d0" stroke="#1b2026" stroke-width="1"/>
+  <!-- Muted container stacks -->
+  <rect x="24" y="19" width="7" height="7" fill="#2f6f73" stroke="#1b2026" stroke-width="0.9"/>
+  <rect x="33" y="19" width="7" height="7" fill="#c9c0a4" stroke="#1b2026" stroke-width="0.9"/>
+  <rect x="24" y="27" width="7" height="7" fill="#d9a441" stroke="#1b2026" stroke-width="0.9"/>
+  <rect x="33" y="27" width="7" height="7" fill="#2f6f73" stroke="#1b2026" stroke-width="0.9"/>
+  <rect x="24" y="35" width="7" height="7" fill="#8a2b2b" stroke="#1b2026" stroke-width="0.9"/>
+  <rect x="33" y="35" width="7" height="7" fill="#c9c0a4" stroke="#1b2026" stroke-width="0.9"/>
+  <rect x="24" y="43" width="7" height="7" fill="#2f6f73" stroke="#1b2026" stroke-width="0.9"/>
+  <rect x="33" y="43" width="7" height="7" fill="#d9a441" stroke="#1b2026" stroke-width="0.9"/>
+  <rect x="25" y="52" width="14" height="5" fill="#4a525c" stroke="#1b2026" stroke-width="1"/>
+</svg>

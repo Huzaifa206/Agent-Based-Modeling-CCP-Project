@@ -1,0 +1,23 @@
+{
+  "id": "s6_friendshoring",
+  "name": "S6: Friend-Shoring vs Global",
+  "description": "High tariffs and strategic decoupling between rival blocs testing efficiency loss vs supply-chain resilience under shock.",
+  "seed": 4206,
+  "startDate": "2026-01-05",
+  "enabledCountries": ["USA","CHN","SAU","ARE","IRN","JPN","KOR","IND","DEU","GBR","RUS","UKR","TWN","QAT","SGP","EGY","TUR","BRA","AUS","NOR","CAN","MEX","FRA","ITA","NLD","NGA"],
+  "initialRelationOverrides": [
+    { "from": "USA", "to": "CHN", "score": -42, "rivalry": true, "tariffRate": 0.35 },
+    { "from": "CHN", "to": "USA", "score": -42, "rivalry": true, "tariffRate": 0.35 },
+    { "from": "DEU", "to": "RUS", "score": -58, "rivalry": true, "sanctionLevel": 0.75 },
+    { "from": "USA", "to": "CAN", "score": 82, "fta": true, "tariffRate": 0.01 },
+    { "from": "USA", "to": "MEX", "score": 74, "fta": true, "tariffRate": 0.02 },
+    { "from": "USA", "to": "JPN", "score": 85, "fta": true, "allianceStrength": 0.9, "tariffRate": 0.01 },
+    { "from": "USA", "to": "KOR", "score": 82, "fta": true, "allianceStrength": 0.85, "tariffRate": 0.01 }
+  ],
+  "chokepointStates": {},
+  "tradePolicyOverrides": [],
+  "shockSchedule": [
+    { "tick": 3, "type": "chokepoint_status", "targetId": "taiwan_strait", "value": "restricted", "description": "Bloc tension restricts Taiwan Strait shipping." },
+    { "tick": 5, "type": "tariff", "targetId": "USA->CHN", "value": 0.45, "description": "Additional friend-shoring tariffs raised." }
+  ]
+}

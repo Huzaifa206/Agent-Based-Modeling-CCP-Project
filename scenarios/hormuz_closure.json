@@ -1,0 +1,54 @@
+{
+  "id": "hormuz_closure",
+  "name": "Hormuz Closure",
+  "description": "Strait of Hormuz closure in week 2 triggers Gulf pipeline bypass routing, LNG supply squeeze, freight & war-risk insurance spikes, Asian importer reserve drawdowns, and emergent diplomatic/naval responses.",
+  "seed": 4202026,
+  "startDate": "2026-01-05",
+  "enabledCountries": [
+    "USA",
+    "CHN",
+    "SAU",
+    "ARE",
+    "QAT",
+    "IRN",
+    "JPN",
+    "KOR",
+    "IND",
+    "DEU",
+    "RUS",
+    "UKR"
+  ],
+  "initialRelationOverrides": [
+    {
+      "from": "USA",
+      "to": "IRN",
+      "score": -72,
+      "rivalry": true,
+      "sanctionLevel": 0.88
+    },
+    {
+      "from": "IRN",
+      "to": "USA",
+      "score": -76,
+      "rivalry": true,
+      "sanctionLevel": 0.88
+    }
+  ],
+  "chokepointStates": {
+    "strait_of_hormuz": {
+      "status": "open",
+      "capacityFraction": 1.0,
+      "riskIndex": 0.08
+    }
+  },
+  "tradePolicyOverrides": [],
+  "shockSchedule": [
+    {
+      "tick": 2,
+      "type": "chokepoint_status",
+      "targetId": "strait_of_hormuz",
+      "value": "closed",
+      "description": "Complete commercial transit closure across the Strait of Hormuz"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "useDefineForClassFields": true,
+    "lib": ["ES2022", "DOM", "DOM.Iterable", "WebWorker"],
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "noImplicitOverride": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "jsx": "react-jsx",
+    "outDir": "dist",
+    "baseUrl": ".",
+    "paths": {
+      "@sim/*": ["sim/*"],
+      "@trade/*": ["trade/*"],
+      "@data/*": ["data/*"],
+      "@render/*": ["render/*"],
+      "@audio/*": ["audio/*"],
+      "@narrative/*": ["narrative/*"],
+      "@ui/*": ["ui/*"],
+      "@scenarios/*": ["scenarios/*"]
+    }
+  },
+  "include": ["sim", "trade", "data", "scenarios", "tests", "ui", "render", "audio", "narrative", "sprites", "src"]
+}
